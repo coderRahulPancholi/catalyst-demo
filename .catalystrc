@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "31526000000011087",
+      "name": "cab-service",
+      "domain": {
+        "id": "50039379847",
+        "name": "cab-service-60066373709.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60066373709",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

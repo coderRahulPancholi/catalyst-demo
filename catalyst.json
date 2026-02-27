@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "targets": [
+      "rental_api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "caber",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}
